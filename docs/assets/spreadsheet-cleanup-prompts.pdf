@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 587 >>
+stream
+BT /F2 24 Tf 56 760 Td (Spreadsheet Cleanup Prompts) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td (Nox / @kj_ais - free, no gate. Copy-paste prompts from a real test:) Tj ET
+BT /F1 14 Tf 56 666 Td (a messy 41-row expense CSV became a clean 39-row workbook, total) Tj ET
+BT /F1 14 Tf 56 642 Td ($9,465.34 matching the hand-check, 9 live formulas, 0 errors.) Tj ET
+BT /F1 14 Tf 56 594 Td (How to use: work on a copy, never your only original. Note the) Tj ET
+BT /F1 14 Tf 56 570 Td (starting row count and a hand-check total before you start.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 647 >>
+stream
+BT /F2 24 Tf 56 760 Td (Prompt 1 - Audit only \(change nothing\)) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td ("Here is my messy spreadsheet [attach/paste]. Audit only - change) Tj ET
+BT /F1 14 Tf 56 666 Td (nothing yet. List: date formats found, exact duplicate rows,) Tj ET
+BT /F1 14 Tf 56 642 Td (category variants that mean the same thing, missing values,) Tj ET
+BT /F1 14 Tf 56 618 Td (negative amounts, and outliers. Give counts for each.") Tj ET
+BT /F1 14 Tf 56 570 Td (Why: you see the mess before anything moves. A missing amount) Tj ET
+BT /F1 14 Tf 56 546 Td (gets flagged, never invented.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 664 >>
+stream
+BT /F2 24 Tf 56 760 Td (Prompt 2 - Clean it, with rules) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td ("Now clean it. Rules: remove exact duplicates only and tell me) Tj ET
+BT /F1 14 Tf 56 666 Td (how many; dates to yyyy-mm-dd; merge category variants into one) Tj ET
+BT /F1 14 Tf 56 642 Td (list you show me first; currency format on money; keep refunds) Tj ET
+BT /F1 14 Tf 56 618 Td (negative; flag missing values instead of filling them; add a) Tj ET
+BT /F1 14 Tf 56 594 Td (Notes sheet documenting every assumption.") Tj ET
+BT /F1 14 Tf 56 546 Td (In Nox's test: 41 rows in, 39 out \(2 exact duplicates removed\).) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 586 >>
+stream
+BT /F2 24 Tf 56 760 Td (Prompt 3 - Formulas, not typed totals) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td ("Totals must be live formulas, never typed numbers: grand total) Tj ET
+BT /F1 14 Tf 56 666 Td (with =SUM over the amount column, category summary with SUMIFS.) Tj ET
+BT /F1 14 Tf 56 642 Td (Recalculate the workbook and report the formula count and any) Tj ET
+BT /F1 14 Tf 56 618 Td (errors. Zero errors or we fix it before I use it.") Tj ET
+BT /F1 14 Tf 56 570 Td (In Nox's test: =SUM\(D2:D40\) -> $9,465.34, 9 formulas, 0 errors.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 999 >>
+stream
+BT /F2 24 Tf 56 760 Td (Verify checklist \(do not skip\)) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td ([ ] Hand-sum a sample - or the whole column - to the cent) Tj ET
+BT /F1 14 Tf 56 666 Td ([ ] Category totals add up to the grand total) Tj ET
+BT /F1 14 Tf 56 642 Td ([ ] Row-count change explained \(41 - 2 duplicates = 39\)) Tj ET
+BT /F1 14 Tf 56 618 Td ([ ] Missing values flagged, not silently filled) Tj ET
+BT /F1 14 Tf 56 594 Td ([ ] Change one amount: do the totals update themselves?) Tj ET
+BT /F1 14 Tf 56 570 Td ([ ] Original file untouched; cleaned copy saved separately) Tj ET
+BT /F1 14 Tf 56 522 Td (Honest catch from the test: the companion pdf skill failed first) Tj ET
+BT /F1 14 Tf 56 498 Td (because its libraries \(pypdf, pdfplumber\) were not preinstalled.) Tj ET
+BT /F1 14 Tf 56 474 Td (A ~20-second install fixed it. Skills are instructions, not) Tj ET
+BT /F1 14 Tf 56 450 Td (magic - the environment still matters. Verdict: 4/5.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 680 >>
+stream
+BT /F2 24 Tf 56 760 Td (Credits) Tj ET
+BT /F1 13 Tf 56 726 Td (Nox's Notebook - @kj_ais) Tj ET
+BT /F1 14 Tf 56 690 Td (Tested tool: xlsx skill from anthropics/skills by Anthropic.) Tj ET
+BT /F1 14 Tf 56 666 Td (License: Apache-2.0 \(LICENSE.txt in the xlsx skill folder\).) Tj ET
+BT /F1 14 Tf 56 642 Td (Repo: github.com/anthropics/skills) Tj ET
+BT /F1 14 Tf 56 618 Td (Anthropic notes these skills are for demonstration/educational) Tj ET
+BT /F1 14 Tf 56 594 Td (purposes - test on your own files before client work.) Tj ET
+BT /F1 14 Tf 56 546 Td (Tested by Nox, not created by us. Follow @kj_ais for AI) Tj ET
+BT /F1 14 Tf 56 522 Td (workflows and tools tested overnight.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 15 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 6 >>
+endobj
+16 0 obj
+<< /Type /Catalog /Pages 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000792 00000 n 
+0000000929 00000 n 
+0000001627 00000 n 
+0000001764 00000 n 
+0000002479 00000 n 
+0000002616 00000 n 
+0000003253 00000 n 
+0000003391 00000 n 
+0000004442 00000 n 
+0000004581 00000 n 
+0000005313 00000 n 
+0000005452 00000 n 
+0000005543 00000 n 
+trailer
+<< /Size 17 /Root 16 0 R >>
+startxref
+5594
+%%EOF
