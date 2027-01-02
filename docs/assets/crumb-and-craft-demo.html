@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crumb &amp; Craft — Neighborhood Bakery</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background:#fff8f0; color:#3b2a1e; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:18px 6vw; background:#fff8f0; }
+  .logo { font-size:26px; font-weight:bold; }
+  .logo span { color:#c96f2e; }
+  nav a { color:#3b2a1e; text-decoration:none; margin-left:22px; font-size:16px; }
+  .hero { text-align:center; padding:64px 6vw 56px; background:linear-gradient(160deg,#ffe9d2,#fff8f0); }
+  .hero h1 { font-size:52px; line-height:1.1; margin-bottom:16px; }
+  .hero h1 em { color:#c96f2e; }
+  .hero p { font-size:20px; color:#7a5c44; max-width:560px; margin:0 auto 28px; }
+  .btn { display:inline-block; background:#c96f2e; color:#fff; padding:15px 36px; border-radius:999px;
+         text-decoration:none; font-size:18px; border:none; cursor:pointer; font-family:inherit; }
+  .btn:hover { background:#a95a22; }
+  section { padding:52px 6vw; }
+  h2 { text-align:center; font-size:34px; margin-bottom:32px; }
+  .cards { display:flex; gap:22px; justify-content:center; flex-wrap:wrap; }
+  .card { background:#fff; border:1px solid #f0ddc8; border-radius:18px; padding:28px; width:280px;
+          box-shadow:0 6px 18px rgba(120,72,30,.08); text-align:center; }
+  .card .emoji { font-size:44px; }
+  .card h3 { font-size:22px; margin:12px 0 8px; }
+  .card p { color:#7a5c44; font-size:16px; margin-bottom:14px; }
+  .price { font-size:24px; font-weight:bold; color:#c96f2e; }
+  .hours { background:#3b2a1e; color:#fff8f0; text-align:center; }
+  .hours table { margin:0 auto; border-collapse:collapse; font-size:18px; }
+  .hours td { padding:7px 26px; text-align:left; }
+  .hours td:last-child { text-align:right; color:#f2c894; }
+  form { max-width:460px; margin:0 auto; background:#fff; border:1px solid #f0ddc8;
+         border-radius:18px; padding:30px; box-shadow:0 6px 18px rgba(120,72,30,.08); }
+  label { display:block; font-size:15px; margin:16px 0 6px; color:#7a5c44; }
+  input, select { width:100%; padding:12px; font-size:16px; border:1px solid #e3cdb2;
+                  border-radius:10px; font-family:inherit; background:#fffdf9; }
+  form .btn { width:100%; margin-top:24px; }
+  #confirm { display:none; margin-top:18px; background:#e9f6e9; border:1px solid #9ccc9c;
+             color:#2e6b2e; padding:14px; border-radius:10px; text-align:center; font-size:16px; }
+  footer { text-align:center; padding:28px; color:#a98a6d; font-size:14px; }
+  @media (max-width:640px) { .hero h1{font-size:38px;} nav{display:none;} .card{width:100%;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Crumb <span>&amp;</span> Craft</div>
+  <nav><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#order">Order</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Fresh bread,<br><em>baked at dawn.</em></h1>
+  <p>Small-batch loaves, croissants, and cakes from your neighborhood bakery. Order ahead, skip the line.</p>
+  <a class="btn" href="#order">Order for pickup</a>
+</div>
+
+<section id="menu">
+  <h2>Today's favorites</h2>
+  <div class="cards">
+    <div class="card"><div class="emoji">🍞</div><h3>Sourdough Loaf</h3>
+      <p>Slow-fermented 24 hours, crackling crust.</p><div class="price">$8</div></div>
+    <div class="card"><div class="emoji">🥐</div><h3>Butter Croissant</h3>
+      <p>27 layers, baked golden every morning.</p><div class="price">$4.50</div></div>
+    <div class="card"><div class="emoji">🍰</div><h3>Seasonal Cake Slice</h3>
+      <p>This week: spiced apple with brown-butter frosting.</p><div class="price">$6</div></div>
+  </div>
+</section>
+
+<section class="hours" id="hours">
+  <h2>Opening hours</h2>
+  <table>
+    <tr><td>Monday – Friday</td><td>7:00 AM – 6:00 PM</td></tr>
+    <tr><td>Saturday</td><td>8:00 AM – 4:00 PM</td></tr>
+    <tr><td>Sunday</td><td>Closed (dough rests too)</td></tr>
+  </table>
+</section>
+
+<section id="order">
+  <h2>Order for pickup</h2>
+  <form id="orderForm">
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="e.g. Alex" required>
+    <label for="item">Item</label>
+    <select id="item">
+      <option>Sourdough Loaf — $8</option>
+      <option>Butter Croissant — $4.50</option>
+      <option>Seasonal Cake Slice — $6</option>
+    </select>
+    <label for="qty">Quantity</label>
+    <input id="qty" type="number" min="1" max="20" value="1" required>
+    <button class="btn" type="submit">Place order</button>
+    <div id="confirm"></div>
+  </form>
+</section>
+
+<footer>Crumb &amp; Craft — a fictional bakery. Demo page built from one prompt.</footer>
+
+<script>
+  document.getElementById('orderForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var item = document.getElementById('item').value;
+    var qty  = document.getElementById('qty').value;
+    var box  = document.getElementById('confirm');
+    box.textContent = 'Thanks, ' + name + '! ' + qty + ' × ' + item.split(' — ')[0] +
+                      ' reserved for pickup. See you soon.';
+    box.style.display = 'block';
+  });
+</script>
+</body>
+</html>
